@@ -8,13 +8,9 @@
 - Java Embedded
 
 ### Quick start
-- project_home> Main.java 생성
-
-***
+project_home> Main.java 생성
 public class Main {
   public static void main(String[] args) {
     System.out.println("Hello World");
   }
 }
-
-***
