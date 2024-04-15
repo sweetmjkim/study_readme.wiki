@@ -28,9 +28,7 @@ project_home> java Main.class
 |분류|설명|비고|
 |---|---|---|
 |Data Class|---|[Java Date~Java Wrapper Classes](https://www.w3schools.com/java/java_date.asp)|
-|OOP|
-Object-Oriented Programming
-|My wiki, [OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
+|OOP|Object-Oriented Programming|My wiki, [OOP ~Interface](https://www.w3schools.com/java/java_oop.asp)|
 |Java RegEx|---|[Java Regular Expressions](https://www.w3schools.com/java/java_regex.asp)|
 
 ### Advanced
