@@ -17,3 +17,7 @@ public class Main {
 }
 ```
 project_home> java Main.class
+
+### Beginner
+|분류|설명|비고|
+|---|---|---|
