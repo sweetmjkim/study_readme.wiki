@@ -3,6 +3,6 @@
 - Learn Refer : https://www.w3schools.com/java/, https://www.tutorialspoint.com/java/index.htm
 
 ### Java Platform
-* ##### Java SE(Standard Edition) : [Doc version 20](https://docs.oracle.com/en/java/javase/20/), [API version 20](https://docs.oracle.com/en/java/javase/20/docs/api/index.html)
-* ##### Java EE(Enterprise Edition) : [Doc version 7](https://docs.oracle.com/javaee/7/index.html), [API version 7](https://docs.oracle.com/javaee/7/api/toc.htm)
-* ##### Java Embedded
+- Java SE(Standard Edition) : [Doc version 20](https://docs.oracle.com/en/java/javase/20/), [API version 20](https://docs.oracle.com/en/java/javase/20/docs/api/index.html)
+- Java EE(Enterprise Edition) : [Doc version 7](https://docs.oracle.com/javaee/7/index.html), [API version 7](https://docs.oracle.com/javaee/7/api/toc.htm)
+- Java Embedded
