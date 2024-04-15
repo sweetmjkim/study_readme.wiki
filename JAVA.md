@@ -1,6 +1,6 @@
 ### JAVA HOME
-* ##### Official Refer : https://docs.oracle.com/en/java/
-* ##### Learn Refer : https://www.w3schools.com/java/, https://www.tutorialspoint.com/java/index.htm
+- Official Refer : https://docs.oracle.com/en/java/
+- Learn Refer : https://www.w3schools.com/java/, https://www.tutorialspoint.com/java/index.htm
 
 ### Java Platform
 * ##### Java SE(Standard Edition) : [Doc version 20](https://docs.oracle.com/en/java/javase/20/), [API version 20](https://docs.oracle.com/en/java/javase/20/docs/api/index.html)
