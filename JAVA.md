@@ -21,3 +21,5 @@ project_home> java Main.class
 ### Beginner
 |분류|설명|비고|
 |---|---|---|
+|Syntax|java basic syntax|[Output / Print ~ Break and Continue](https://www.w3schools.com/java/java_output.asp), [Scanner](https://www.w3schools.com/java/java_user_input.asp), [Arrays](https://www.w3schools.com/java/java_arrays.asp)|
+|Methods|block of code which only runs when it is called|My wiki, [Java Methods ~](https://www.w3schools.com/java/java_methods.asp)|
