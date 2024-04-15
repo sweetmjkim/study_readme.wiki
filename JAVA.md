@@ -16,3 +16,4 @@ public class Main {
   }
 }
 ```
+project_home> java Main.class
